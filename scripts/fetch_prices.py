@@ -24,6 +24,18 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 BID_RE = re.compile(r"shpbid:(\d{3,9}),shpkey:\d+,shpname:'([^']*)'")
 FALLBACK_RE = re.compile(r"最安価格\(税込\)：\s*[¥￥]([0-9,]+)")
+HISTORY_RE = re.compile(
+    r'<td class="date">(\d{4})年(\d{1,2})月(\d{1,2})日\s*</td>\s*'
+    r'<td class="price"><strong>&yen;([0-9,]+)</strong></td>')
+
+
+def parse_price_history(html: str):
+    """価格推移ページの「日別の価格変動」（直近30日）-> [{date, price}]（日付昇順）。"""
+    rows = {}
+    for y, m, d, price in HISTORY_RE.findall(html):
+        date = f"{int(y):04d}-{int(m):02d}-{int(d):02d}"
+        rows[date] = int(price.replace(",", ""))
+    return [{"date": d, "price": rows[d]} for d in sorted(rows)]
 
 
 def parse_kakaku(html: str):
@@ -37,16 +49,28 @@ def parse_kakaku(html: str):
     return None, None
 
 
-def fetch(kakaku_id: str):
-    url = f"https://kakaku.com/item/{kakaku_id}/"
+def _get(url: str) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as res:
         raw = res.read()
-    html = raw.decode("shift_jis", errors="ignore")
-    price, shop = parse_kakaku(html)
+    return raw.decode("shift_jis", errors="ignore")
+
+
+def fetch(kakaku_id: str):
+    url = f"https://kakaku.com/item/{kakaku_id}/"
+    price, shop = parse_kakaku(_get(url))
     if price is None:
         raise ValueError("price not found in page")
     return price, shop, url
+
+
+def fetch_history(kakaku_id: str):
+    """価格推移ページから過去の日別最安値を取得する。失敗時は空リスト（任意処理）。"""
+    try:
+        return parse_price_history(_get(f"https://kakaku.com/item/{kakaku_id}/pricehistory/"))
+    except Exception as e:
+        print(f"WARN history {kakaku_id}: {e}")
+        return []
 
 
 def main() -> int:
@@ -76,9 +100,17 @@ def main() -> int:
             failed.append(prod["id"])
             time.sleep(3)
             continue
-        hist = [h for h in entry["history"] if h["date"] != today]
-        hist.append({"date": today, "price": price, "shop": shop})
-        hist.sort(key=lambda h: h["date"])
+        # 過去履歴のバックフィル（価格.comの価格推移ページ、直近30日分）。
+        # 自前の日次取得（既存エントリと当日分）を正とし、欠けた日付だけを補う。
+        merged = {}
+        for h in fetch_history(prod["kakaku_id"]):
+            merged[h["date"]] = {"date": h["date"], "price": h["price"],
+                                 "shop": None, "backfilled": True}
+        for h in entry["history"]:
+            if h["date"] != today:
+                merged[h["date"]] = h
+        merged[today] = {"date": today, "price": price, "shop": shop}
+        hist = [merged[d] for d in sorted(merged)]
         entry["history"] = hist
         entry["latest"] = {"date": today, "price": price, "shop": shop}
         prices = [h["price"] for h in hist]

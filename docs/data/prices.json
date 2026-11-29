@@ -4,6 +4,132 @@
       "id": "crucial-ct32g56c46u5",
       "history": [
         {
+          "date": "2026-10-30",
+          "price": 86000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-10-31",
+          "price": 86000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-10",
+          "price": 84980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-11",
+          "price": 84980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-12",
+          "price": 84980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-13",
+          "price": 84980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-14",
+          "price": 84980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-15",
+          "price": 88980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-16",
+          "price": 108880,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-17",
+          "price": 109800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-18",
+          "price": 109800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-19",
+          "price": 109600,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-20",
+          "price": 109600,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-21",
+          "price": 109600,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-22",
+          "price": 109600,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-23",
+          "price": 109600,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 106000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 106000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 106000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 106000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 106000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
           "date": "2026-11-29",
           "price": 106000,
           "shop": "楽天市場[rakuten]"
@@ -22,13 +148,139 @@
         "price": 106000,
         "shop": "楽天市場[rakuten]"
       },
-      "min_price": 106000,
-      "max_price": 106000,
+      "min_price": 84980,
+      "max_price": 109800,
       "target_hit": false
     },
     {
       "id": "crucial-cp2k32g56c46u5",
       "history": [
+        {
+          "date": "2026-10-30",
+          "price": 139800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-10-31",
+          "price": 139800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-10",
+          "price": 149855,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-11",
+          "price": 176000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-12",
+          "price": 176000,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-13",
+          "price": 195325,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-14",
+          "price": 195325,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-15",
+          "price": 193005,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-16",
+          "price": 193005,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-17",
+          "price": 193005,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-18",
+          "price": 193005,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-19",
+          "price": 195325,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-20",
+          "price": 195325,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-21",
+          "price": 195325,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-22",
+          "price": 194800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-23",
+          "price": 194800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 194800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 197413,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 197413,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 188810,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 188810,
+          "shop": null,
+          "backfilled": true
+        },
         {
           "date": "2026-11-29",
           "price": 169000,
@@ -48,13 +300,139 @@
         "price": 169000,
         "shop": "Amazon.co.jp"
       },
-      "min_price": 169000,
-      "max_price": 169000,
+      "min_price": 139800,
+      "max_price": 197413,
       "target_hit": false
     },
     {
       "id": "wd-sn7100-2tb",
       "history": [
+        {
+          "date": "2026-10-30",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-10-31",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-10",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-11",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-12",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-13",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-14",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-15",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-16",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-17",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-18",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-19",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-20",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-21",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-22",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-23",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 54980,
+          "shop": null,
+          "backfilled": true
+        },
         {
           "date": "2026-11-29",
           "price": 54980,
@@ -82,6 +460,132 @@
       "id": "wd-sn850x-2tb",
       "history": [
         {
+          "date": "2026-10-30",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-10-31",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-10",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-11",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-12",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-13",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-14",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-15",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-16",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-17",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-18",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-19",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-20",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-21",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-22",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-23",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 59980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
           "date": "2026-11-29",
           "price": 59980,
           "shop": "PC-IDEA[kaago]"
@@ -108,6 +612,132 @@
       "id": "samsung-990pro-2tb",
       "history": [
         {
+          "date": "2026-10-30",
+          "price": 76980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-10-31",
+          "price": 76980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-10",
+          "price": 76980,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-11",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-12",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-13",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-14",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-15",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-16",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-17",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-18",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-19",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-20",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-21",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-22",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-23",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 83800,
+          "shop": null,
+          "backfilled": true
+        },
+        {
           "date": "2026-11-29",
           "price": 82800,
           "shop": "Amazon.co.jp"
@@ -126,10 +756,10 @@
         "price": 82800,
         "shop": "Amazon.co.jp"
       },
-      "min_price": 82800,
-      "max_price": 82800,
+      "min_price": 76980,
+      "max_price": 83800,
       "target_hit": false
     }
   ],
-  "updated_at": "2026-11-29T18:04:30+09:00"
+  "updated_at": "2026-11-29T18:08:19+09:00"
 }
