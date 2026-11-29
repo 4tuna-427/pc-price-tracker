@@ -1,1 +1,55 @@
-{"_comment":"監視対象。kakaku_id は価格.comの商品ID（URLの K000xxxxxxx）。target_price は買い目標（税込）。null の間は判定しない。製品を足すときはこのファイルに1件追加するだけ。","products":[{"category":"memory","id":"crucial-ct32g56c46u5","kakaku_id":"K0001554219","model":"CT32G56C46U5","name":"Crucial DDR5-5600 32GB×1","note":"増設の本命候補。既存の32GB×1（FRONTIER標準、速度表記なし）と組み合わせて64GBデュアルチャネル化する想定。JEDEC準拠品なら速度・タイミングが揃いやすい。購入前に実機の搭載メモリ（速度・CL）をCPU-Z等で確認すること。","spec":"DDR5-5600 / CL46 / UDIMM / JEDEC準拠","target_price":null},{"category":"memory","id":"crucial-cp2k32g56c46u5","kakaku_id":"K0001579727","model":"CP2K32G56C46U5","name":"Crucial DDR5-5600 32GB×2 キット","note":"混載が不安定な場合の保険。既存1枚を外してキット2枚に差し替えるプラン用。単品増設より割高なので価格差の把握用に監視する。","spec":"DDR5-5600 / CL46 / UDIMM / 64GBキット","target_price":null},{"category":"ssd","id":"wd-sn7100-2tb","kakaku_id":"K0001673420","model":"WDS200T4X0E","name":"WD Black SN7100 2TB","note":"空きM.2_2スロット（Gen4 x4、2280対応）への増設候補。以前の自作プランでメイン用に選んだ実績あり。コスパ枠。","spec":"NVMe Gen4 x4 / M.2 2280 / TLC / 読込7,250MB/s級","target_price":null},{"category":"ssd","id":"wd-sn850x-2tb","kakaku_id":"K0001467995","model":"WDS200T2X0E","name":"WD Black SN850X 2TB","note":"Gen4最速クラスの定番。SN7100との価格差が縮んだらこちらが本命。","spec":"NVMe Gen4 x4 / M.2 2280 / TLC / 読込7,300MB/s・書込6,600MB/s","target_price":null},{"category":"ssd","id":"samsung-990pro-2tb","kakaku_id":"K0001504089","model":"MZ-V9P2T0B-IT","name":"Samsung 990 PRO 2TB","note":"性能の上限把握用。価格がSN850Xに近づいたときだけ検討する。","spec":"NVMe Gen4 x4 / M.2 2280 / V-NAND TLC / 読込7,450MB/s・書込6,900MB/s","target_price":null}]}
+{
+  "_comment": "監視対象。kakaku_id は価格.comの商品ID（URLの K000xxxxxxx）。target_price は買い目標（税込）。null の間は判定しない。製品を足すときはこのファイルに1件追加するだけ。",
+  "products": [
+    {
+      "category": "memory",
+      "id": "crucial-ct32g56c46u5",
+      "kakaku_id": "K0001554219",
+      "model": "CT32G56C46U5",
+      "name": "Crucial DDR5-5600 32GB×1",
+      "note": "増設の本命候補。既存の32GB×1（FRONTIER標準、速度表記なし）と組み合わせて64GBデュアルチャネル化する想定。JEDEC準拠品なら速度・タイミングが揃いやすい。購入前に実機の搭載メモリ（速度・CL）をCPU-Z等で確認すること。",
+      "spec": "DDR5-5600 / CL46 / UDIMM / JEDEC準拠",
+      "target_price": 90000
+    },
+    {
+      "category": "memory",
+      "id": "crucial-cp2k32g56c46u5",
+      "kakaku_id": "K0001579727",
+      "model": "CP2K32G56C46U5",
+      "name": "Crucial DDR5-5600 32GB×2 キット",
+      "note": "混載が不安定な場合の保険。既存1枚を外してキット2枚に差し替えるプラン用。単品増設より割高なので価格差の把握用に監視する。",
+      "spec": "DDR5-5600 / CL46 / UDIMM / 64GBキット",
+      "target_price": null
+    },
+    {
+      "category": "ssd",
+      "id": "wd-sn7100-2tb",
+      "kakaku_id": "K0001673420",
+      "model": "WDS200T4X0E",
+      "name": "WD Black SN7100 2TB",
+      "note": "空きM.2_2スロット（Gen4 x4、2280対応）への増設候補。以前の自作プランでメイン用に選んだ実績あり。コスパ枠。",
+      "spec": "NVMe Gen4 x4 / M.2 2280 / TLC / 読込7,250MB/s級",
+      "target_price": null
+    },
+    {
+      "category": "ssd",
+      "id": "wd-sn850x-2tb",
+      "kakaku_id": "K0001467995",
+      "model": "WDS200T2X0E",
+      "name": "WD Black SN850X 2TB",
+      "note": "Gen4最速クラスの定番。SN7100との価格差が縮んだらこちらが本命。",
+      "spec": "NVMe Gen4 x4 / M.2 2280 / TLC / 読込7,300MB/s・書込6,600MB/s",
+      "target_price": 55000
+    },
+    {
+      "category": "ssd",
+      "id": "samsung-990pro-2tb",
+      "kakaku_id": "K0001504089",
+      "model": "MZ-V9P2T0B-IT",
+      "name": "Samsung 990 PRO 2TB",
+      "note": "性能の上限把握用。価格がSN850Xに近づいたときだけ検討する。",
+      "spec": "NVMe Gen4 x4 / M.2 2280 / V-NAND TLC / 読込7,450MB/s・書込6,900MB/s",
+      "target_price": null
+    }
+  ]
+}

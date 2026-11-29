@@ -141,7 +141,7 @@
       "spec": "DDR5-5600 / CL46 / UDIMM / JEDEC準拠",
       "note": "増設の本命候補。既存の32GB×1（FRONTIER標準、速度表記なし）と組み合わせて64GBデュアルチャネル化する想定。JEDEC準拠品なら速度・タイミングが揃いやすい。購入前に実機の搭載メモリ（速度・CL）をCPU-Z等で確認すること。",
       "kakaku_id": "K0001554219",
-      "target_price": null,
+      "target_price": 90000,
       "url": "https://kakaku.com/item/K0001554219/",
       "latest": {
         "date": "2026-11-29",
@@ -597,7 +597,7 @@
       "spec": "NVMe Gen4 x4 / M.2 2280 / TLC / 読込7,300MB/s・書込6,600MB/s",
       "note": "Gen4最速クラスの定番。SN7100との価格差が縮んだらこちらが本命。",
       "kakaku_id": "K0001467995",
-      "target_price": null,
+      "target_price": 55000,
       "url": "https://kakaku.com/item/K0001467995/",
       "latest": {
         "date": "2026-11-29",
@@ -761,5 +761,5 @@
       "target_hit": false
     }
   ],
-  "updated_at": "2026-11-29T18:08:19+09:00"
+  "updated_at": "2026-11-29T18:55:42+09:00"
 }
