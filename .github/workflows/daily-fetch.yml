@@ -1,0 +1,43 @@
+name: daily-price-fetch
+
+# 毎日 10:00 JST に価格.comから最安値を取得し、docs/data/prices.json を更新して commit する。
+# git が永続化層（Actions ランナーは使い捨てのため、履歴はリポジトリに残す）。
+on:
+  schedule:
+    - cron: "0 1 * * *" # 01:00 UTC = 10:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run parser fixture test
+        run: python scripts/test_fetch.py
+
+      - name: Fetch prices
+        run: python scripts/fetch_prices.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- docs/data/prices.json; then
+            echo "no change"
+          else
+            git add docs/data/prices.json
+            git commit -m "prices: daily fetch $(date -u +%F)"
+            git push
+          fi

@@ -1,0 +1,135 @@
+{
+  "products": [
+    {
+      "id": "crucial-ct32g56c46u5",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 106000,
+          "shop": "楽天市場[rakuten]"
+        }
+      ],
+      "category": "memory",
+      "name": "Crucial DDR5-5600 32GB×1",
+      "model": "CT32G56C46U5",
+      "spec": "DDR5-5600 / CL46 / UDIMM / JEDEC準拠",
+      "note": "増設の本命候補。既存の32GB×1（FRONTIER標準、速度表記なし）と組み合わせて64GBデュアルチャネル化する想定。JEDEC準拠品なら速度・タイミングが揃いやすい。購入前に実機の搭載メモリ（速度・CL）をCPU-Z等で確認すること。",
+      "kakaku_id": "K0001554219",
+      "target_price": null,
+      "url": "https://kakaku.com/item/K0001554219/",
+      "latest": {
+        "date": "2026-11-29",
+        "price": 106000,
+        "shop": "楽天市場[rakuten]"
+      },
+      "min_price": 106000,
+      "max_price": 106000,
+      "target_hit": false
+    },
+    {
+      "id": "crucial-cp2k32g56c46u5",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 169000,
+          "shop": "Amazon.co.jp"
+        }
+      ],
+      "category": "memory",
+      "name": "Crucial DDR5-5600 32GB×2 キット",
+      "model": "CP2K32G56C46U5",
+      "spec": "DDR5-5600 / CL46 / UDIMM / 64GBキット",
+      "note": "混載が不安定な場合の保険。既存1枚を外してキット2枚に差し替えるプラン用。単品増設より割高なので価格差の把握用に監視する。",
+      "kakaku_id": "K0001579727",
+      "target_price": null,
+      "url": "https://kakaku.com/item/K0001579727/",
+      "latest": {
+        "date": "2026-11-29",
+        "price": 169000,
+        "shop": "Amazon.co.jp"
+      },
+      "min_price": 169000,
+      "max_price": 169000,
+      "target_hit": false
+    },
+    {
+      "id": "wd-sn7100-2tb",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 54980,
+          "shop": "PC-IDEA[kaago]"
+        }
+      ],
+      "category": "ssd",
+      "name": "WD Black SN7100 2TB",
+      "model": "WDS200T4X0E",
+      "spec": "NVMe Gen4 x4 / M.2 2280 / TLC / 読込7,250MB/s級",
+      "note": "空きM.2_2スロット（Gen4 x4、2280対応）への増設候補。以前の自作プランでメイン用に選んだ実績あり。コスパ枠。",
+      "kakaku_id": "K0001673420",
+      "target_price": null,
+      "url": "https://kakaku.com/item/K0001673420/",
+      "latest": {
+        "date": "2026-11-29",
+        "price": 54980,
+        "shop": "PC-IDEA[kaago]"
+      },
+      "min_price": 54980,
+      "max_price": 54980,
+      "target_hit": false
+    },
+    {
+      "id": "wd-sn850x-2tb",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 59980,
+          "shop": "PC-IDEA[kaago]"
+        }
+      ],
+      "category": "ssd",
+      "name": "WD Black SN850X 2TB",
+      "model": "WDS200T2X0E",
+      "spec": "NVMe Gen4 x4 / M.2 2280 / TLC / 読込7,300MB/s・書込6,600MB/s",
+      "note": "Gen4最速クラスの定番。SN7100との価格差が縮んだらこちらが本命。",
+      "kakaku_id": "K0001467995",
+      "target_price": null,
+      "url": "https://kakaku.com/item/K0001467995/",
+      "latest": {
+        "date": "2026-11-29",
+        "price": 59980,
+        "shop": "PC-IDEA[kaago]"
+      },
+      "min_price": 59980,
+      "max_price": 59980,
+      "target_hit": false
+    },
+    {
+      "id": "samsung-990pro-2tb",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 82800,
+          "shop": "Amazon.co.jp"
+        }
+      ],
+      "category": "ssd",
+      "name": "Samsung 990 PRO 2TB",
+      "model": "MZ-V9P2T0B-IT",
+      "spec": "NVMe Gen4 x4 / M.2 2280 / V-NAND TLC / 読込7,450MB/s・書込6,900MB/s",
+      "note": "性能の上限把握用。価格がSN850Xに近づいたときだけ検討する。",
+      "kakaku_id": "K0001504089",
+      "target_price": null,
+      "url": "https://kakaku.com/item/K0001504089/",
+      "latest": {
+        "date": "2026-11-29",
+        "price": 82800,
+        "shop": "Amazon.co.jp"
+      },
+      "min_price": 82800,
+      "max_price": 82800,
+      "target_hit": false
+    }
+  ],
+  "updated_at": "2026-11-29T17:42:33+09:00"
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メモリ / SSD 価格トラッカー</title>
+<style>
+  :root { color-scheme: light dark; --accent:#2563eb; --down:#059669; --up:#dc2626; }
+  body { font-family: system-ui, "Hiragino Kaku Gothic ProN", sans-serif; margin: 0; padding: 16px; max-width: 880px; margin-inline: auto; }
+  h1 { font-size: 20px; margin: 8px 0 2px; }
+  .sub { opacity: .7; font-size: 13px; margin-bottom: 16px; }
+  h2 { font-size: 16px; margin: 24px 0 8px; }
+  .card { border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+  .name { font-weight: 700; font-size: 15px; }
+  .model { opacity: .6; font-size: 12px; margin-left: 6px; font-weight: 400; }
+  .price { font-size: 26px; font-weight: 800; margin: 6px 0 2px; }
+  .meta { font-size: 13px; opacity: .85; }
+  .note { font-size: 12.5px; opacity: .75; margin-top: 6px; line-height: 1.5; }
+  .hit { color: var(--down); font-weight: 700; }
+  .down { color: var(--down); } .up { color: var(--up); }
+  svg { display: block; margin-top: 8px; width: 100%; height: 56px; }
+  a { color: var(--accent); }
+  .err { color: var(--up); }
+</style>
+</head>
+<body>
+<h1>メモリ / SSD 価格トラッカー</h1>
+<div class="sub" id="updated">読み込み中…</div>
+<div id="app"></div>
+
+<script>
+const yen = n => "¥" + n.toLocaleString("ja-JP");
+const CATS = [["memory", "メモリ（64GB化）"], ["ssd", "SSD（M.2_2 増設）"]];
+
+function chart(history) {
+  if (history.length < 2) return "";
+  const ps = history.map(h => h.price);
+  const min = Math.min(...ps), max = Math.max(...ps);
+  const span = (max - min) || 1;
+  const W = 600, H = 56, P = 4;
+  const pts = history.map((h, i) => {
+    const x = P + (W - 2 * P) * i / (history.length - 1);
+    const y = H - P - (H - 2 * P) * (h.price - min) / span;
+    return x.toFixed(1) + "," + y.toFixed(1);
+  }).join(" ");
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+    <polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="2"/></svg>`;
+}
+
+function card(p) {
+  const h = p.history || [];
+  const latest = p.latest;
+  let delta = "";
+  if (latest && h.length >= 2) {
+    const prev = h[h.length - 2];
+    const d = latest.price - prev.price;
+    if (d !== 0) delta = ` <span class="${d < 0 ? "down" : "up"}">前日比 ${d > 0 ? "+" : ""}${yen(d).slice(0)}</span>`;
+  }
+  let target = "";
+  if (p.target_price != null && latest) {
+    target = latest.price <= p.target_price
+      ? ` <span class="hit">目標 ${yen(p.target_price)} 達成</span>`
+      : ` 目標 ${yen(p.target_price)} まで あと ${yen(latest.price - p.target_price)}`;
+  }
+  return `<div class="card">
+    <div class="name">${p.name}<span class="model">${p.model || ""}</span></div>
+    ${latest ? `<div class="price">${yen(latest.price)}</div>
+    <div class="meta">${latest.date} 時点の最安値（${latest.shop || "店名不明"}）／ 記録最安 ${yen(p.min_price)}${delta}${target}</div>`
+             : `<div class="meta err">まだ価格が取得できていません</div>`}
+    ${chart(h)}
+    <div class="meta">${p.spec || ""}</div>
+    <div class="note">${p.note || ""} <a href="${p.url}" target="_blank" rel="noopener">価格.comで見る</a></div>
+  </div>`;
+}
+
+fetch("data/prices.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById("updated").textContent =
+      "最終更新: " + new Date(data.updated_at).toLocaleString("ja-JP") + " ／ 毎日10:00 JSTに自動取得";
+    const app = document.getElementById("app");
+    app.innerHTML = CATS.map(([key, label]) => {
+      const items = data.products.filter(p => p.category === key);
+      return items.length ? `<h2>${label}</h2>` + items.map(card).join("") : "";
+    }).join("");
+  })
+  .catch(e => {
+    document.getElementById("updated").innerHTML = '<span class="err">データの読み込みに失敗しました</span>';
+  });
+</script>
+</body>
+</html>
