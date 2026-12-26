@@ -260,6 +260,11 @@
           "date": "2026-12-25",
           "price": 106000,
           "shop": "楽天市場[rakuten]"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 106000,
+          "shop": "楽天市場[rakuten]"
         }
       ],
       "category": "memory",
@@ -271,7 +276,7 @@
       "target_price": 90000,
       "url": "https://kakaku.com/item/K0001554219/",
       "latest": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": 106000,
         "shop": "楽天市場[rakuten]"
       },
@@ -539,6 +544,11 @@
           "date": "2026-12-25",
           "price": 199600,
           "shop": "ノア商社"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 199600,
+          "shop": "ノア商社"
         }
       ],
       "category": "memory",
@@ -550,7 +560,7 @@
       "target_price": null,
       "url": "https://kakaku.com/item/K0001579727/",
       "latest": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": 199600,
         "shop": "ノア商社"
       },
@@ -818,6 +828,11 @@
           "date": "2026-12-25",
           "price": 54980,
           "shop": "PC-IDEA[kaago]"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 54980,
+          "shop": "PC-IDEA[kaago]"
         }
       ],
       "category": "ssd",
@@ -829,7 +844,7 @@
       "target_price": null,
       "url": "https://kakaku.com/item/K0001673420/",
       "latest": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": 54980,
         "shop": "PC-IDEA[kaago]"
       },
@@ -1097,6 +1112,11 @@
           "date": "2026-12-25",
           "price": 63980,
           "shop": "PC-IDEA[kaago]"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 63980,
+          "shop": "PC-IDEA[kaago]"
         }
       ],
       "category": "ssd",
@@ -1108,7 +1128,7 @@
       "target_price": 55000,
       "url": "https://kakaku.com/item/K0001467995/",
       "latest": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": 63980,
         "shop": "PC-IDEA[kaago]"
       },
@@ -1376,6 +1396,11 @@
           "date": "2026-12-25",
           "price": 89980,
           "shop": "Joshin"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 89980,
+          "shop": "Joshin"
         }
       ],
       "category": "ssd",
@@ -1387,7 +1412,7 @@
       "target_price": null,
       "url": "https://kakaku.com/item/K0001504089/",
       "latest": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": 89980,
         "shop": "Joshin"
       },
@@ -1396,5 +1421,5 @@
       "target_hit": false
     }
   ],
-  "updated_at": "2026-12-25T16:10:41+09:00"
+  "updated_at": "2026-12-26T15:50:27+09:00"
 }
